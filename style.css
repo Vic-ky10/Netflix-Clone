@@ -75,7 +75,16 @@ body {
     background: rgba(109, 109, 110, 0.7);
     color: white;
 }
-
+.btn:hover {
+    transform: translateX(10px);
+}
+.btn:focus{
+    transform: scale(1.2);
+   
+}
+.hero-content h1:hover{
+    transform:scale(1.1)
+}
 /* moive-row */
 
 .row{
