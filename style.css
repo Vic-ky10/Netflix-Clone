@@ -22,108 +22,105 @@ body {
   padding: 0 50px;
   background: rgba(0, 0, 0, 0.7);
 }
-.logo{
-    height: 30px;
-    width: 90px;
+.logo {
+  height: 30px;
+  width: 90px;
 }
 
 .nav-links a {
   text-decoration: none;
-  color:rgb(145, 140, 140);
+  color: rgb(145, 140, 140);
   margin-right: 20px;
-  font-size :14px;
- 
-  
+  font-size: 14px;
 }
-.nav-links a:hover{
-    color: white;
-    font-size: 16px;
-    transition: 0.6s;
+.nav-links a:hover {
+  color: white;
+  font-size: 16px;
+  transition: 0.6s;
 }
 
-.hero{
+.hero {
   height: 100vh;
-  background: linear-gradient(to top , rgba(17,17,17,1), rgba(17, 17, 17, 0.2)),
- url("images/banner.jpg") center/cover no-repeat;
+  background:
+    linear-gradient(to top, rgba(17, 17, 17, 1), rgba(17, 17, 17, 0.2)),
+    url("images/banner.jpg") center/cover no-repeat;
   display: flex;
   align-items: center;
   padding: 0 60px;
-
-
 }
 
-.hero-content{
-    max-width: 500px;
+.hero-content {
+  max-width: 500px;
 }
 .hero-content h1 {
-    font-size:48px;
-    margin-bottom: 15px;
+  font-size: 48px;
+  margin-bottom: 15px;
 }
 .hero-content p {
-    font-size: 16px;
-    margin-bottom:15px;
+  font-size: 16px;
+  margin-bottom: 15px;
 }
-.btn{
-    padding: 10px 20px;
-    border-radius: 5px;
-    border: none;
-    margin-right: 10px;
-    cursor: pointer;
-
+.btn {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  margin-right: 10px;
+  cursor: pointer;
 }
-.info{
-    background: rgba(109, 109, 110, 0.7);
-    color: white;
+.info {
+  background: rgba(109, 109, 110, 0.7);
+  color: white;
 }
 .btn:hover {
-    transform: translateX(10px);
+  transform: translateX(10px);
 }
-.btn:focus{
-    transform: scale(1.2);
-   
+.btn:focus {
+  transform: scale(1.2);
 }
-.hero-content h1:hover{
-    transform:scale(1.1)
+.hero-content h1:hover {
+  transform: scale(1.1);
 }
 /* moive-row */
 
-.row{
-    margin-left: 60px;
-    margin-top: 20px;
+.row {
+  margin-left: 60px;
+  margin-top: 20px;
 }
-.row h2{
-    margin-bottom:10px;
+.row h2 {
+  margin-bottom: 10px;
 }
-.movie-row img{
-    width: 200px;
-    border-radius: 6px;
-    transition: tranform 0.3s ease, box-shadow 0.35s ease ;
+.movie-row img {
+  width: 200px;
+  border-radius: 6px;
+  transition:
+    tranform 0.3s ease,
+    box-shadow 0.35s ease;
 }
 
 .movie-row img:hover {
-    transform : scale(1.15);
-    box-shadow : 0 10px 30px rgba(0,0,0,0.6);
-    z-index: 10;
+  transform: scale(1.15);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  z-index: 10;
 }
 
-  /* netflix-originals */
+/* netflix-originals */
 
-  .movie-row.large img{
-    width: 340px;
-    margin: 10px;
-  }
+.movie-row.large img {
+  width: 340px;
+  margin: 10px;
+}
 
-  @media (max-width : 768px){
-    .navbar{
-        padding: 0 20px;
-    }
-    .hero{
-        padding: 0 20px ;
-    }
-    .row{
-        margin-left : 20px;
-    }
-    .hero-content h1 {
-        font-size: 32px;
-    }
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
   }
+  .hero {
+    padding: 0 20px;
+  }
+  .row {
+    margin-left: 20px;
+  }
+  .hero-content h1 {
+    font-size: 32px;
+  }
+}
