@@ -43,8 +43,8 @@ body {
 
 .hero{
   height: 100vh;
-  background: linear-gradient(to top , rgba(17,17,17,1),  rgba(17, 17, 17, 0.2)),
- url("images/banner.jpg")  center/cover no-repeat;
+  background: linear-gradient(to top , rgba(17,17,17,1), rgba(17, 17, 17, 0.2)),
+ url("images/banner.jpg") center/cover no-repeat;
   display: flex;
   align-items: center;
   padding: 0 60px;
@@ -97,9 +97,33 @@ body {
 .movie-row img{
     width: 200px;
     border-radius: 6px;
-    transition: tranform 0.3s ease;
+    transition: tranform 0.3s ease, box-shadow 0.35s ease ;
 }
 
 .movie-row img:hover {
-    transform : scale(1.08)
+    transform : scale(1.15);
+    box-shadow : 0 10px 30px rgba(0,0,0,0.6);
+    z-index: 10;
 }
+
+  /* netflix-originals */
+
+  .movie-row.large img{
+    width: 340px;
+    margin: 10px;
+  }
+
+  @media (max-width : 768px){
+    .navbar{
+        padding: 0 20px;
+    }
+    .hero{
+        padding: 0 20px ;
+    }
+    .row{
+        margin-left : 20px;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+  }
